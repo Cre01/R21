@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Feel Better, My Love 💗</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #ffeaf2;
+      font-family: "Comic Sans MS", cursive, sans-serif;
+      overflow: hidden;
+    }
+
+    .container {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      color: #ff5e99;
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .letter {
+      background: #fff0f6;
+      border: 3px dashed #ffb6d9;
+      border-radius: 20px;
+      padding: 20px;
+      max-width: 600px;
+      margin: 0 auto;
+      font-size: 1.2rem;
+      color: #a33b5c;
+    }
+
+    .cat-img {
+      width: 200px;
+      margin: 20px;
+      animation: float 3s ease-in-out infinite;
+      border-radius: 20px;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .sparkle {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      background: white;
+      border-radius: 50%;
+      opacity: 0.7;
+      animation: sparkle 5s linear infinite;
+    }
+
+    @keyframes sparkle {
+      0% {
+        transform: translateY(-10px);
+        opacity: 0.8;
+      }
+      100% {
+        transform: translateY(100vh);
+        opacity: 0;
+      }
+    }
+
+    .music-btn {
+      margin-top: 20px;
+      background: #ff85b3;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 1rem;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+
+    .music-btn:hover {
+      background: #ff5e99;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Hey,my beautiful Ruy 💖</h1>
+    <img class="cat-img" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWc0YmV5YTVzMmp2Z3Q0ZWd4eHQ5cTYxZWZrcHhkMmQ2dWtvNmF4NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/mCRJDo24UvJMA/giphy.gif" alt="Snuggly Cat"/>
+    
+    <div class="letter">
+      I know you're not feeling the best right now, but I just want you to know that you're loved beyond words. 💕  
+      Take all the rest you need, and know that I’m here cheering you on with hugs, cuddles, and endless support.  
+      You’re the cutest, strongest girl ever – and I’m lucky to have you. 💗
+    </div>
+
+    <button class="music-btn" onclick="playMusic()">Click me</button>
+    <audio id="myAudio" src="once in a moon by Sarah Kang (lyric video).mp3"></audio>
+  </div>
+
+  <script>
+    function playMusic() {
+      const audio = document.getElementById("myAudio");
+      audio.play();
+    }
+
+    // Sparkles animation
+    for (let i = 0; i < 40; i++) {
+      const sparkle = document.createElement("div");
+      sparkle.className = "sparkle";
+      sparkle.style.left = Math.random() * 100 + "vw";
+      sparkle.style.animationDuration = (Math.random() * 5 + 3) + "s";
+      document.body.appendChild(sparkle);
+    }
+  </script>
+</body>
+</html>
